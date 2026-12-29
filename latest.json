@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "versionCode": 1001001,
-  "url": "https://github.com/VedaryanReddy/ved-releases/releases/download/android-v1.1.1/VED-1.1.1-arm64-release.apk",
-  "sha256": "96912c895ddece2531c37a92c5a48028e5fea2ebaca35540590967f2278d70be",
+  "version": "1.2.0",
+  "versionCode": 1002000,
+  "url": "https://github.com/VedaryanReddy/ved-releases/releases/download/android-v1.2.0/VED-1.2.0-arm64-release.apk",
+  "sha256": "720a332f905618a2c3361b83848178026ef7ba18babfd6962ab5ba3b3437fbe3",
   "mb": 24,
   "news": [
-    "Updates now arrive inside the app: VED checks for a new version, downloads it and hands it to Android to install.",
-    "The wake word is taken back out: VED no longer listens for “Hey VED”. The microphone opens when you tap the core, as before."
+    "VED now runs on the current Ultron: morning brief, Spanish and Italian, the browser version, and fixes for memory and AI keys.",
+    "No popup when you switch Pilot on."
   ]
 }
