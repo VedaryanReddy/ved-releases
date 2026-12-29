@@ -1,11 +1,13 @@
 {
-  "version": "1.2.0",
-  "versionCode": 1002000,
-  "url": "https://github.com/VedaryanReddy/ved-releases/releases/download/android-v1.2.0/VED-1.2.0-arm64-release.apk",
-  "sha256": "720a332f905618a2c3361b83848178026ef7ba18babfd6962ab5ba3b3437fbe3",
+  "version": "1.2.1",
+  "versionCode": 1002001,
+  "url": "https://github.com/VedaryanReddy/ved-releases/releases/download/android-v1.2.1/VED-1.2.1-arm64-release.apk",
+  "sha256": "5044218ae10f84dfa8ba43cfa4887fb96b4f16c18b8e0e93cf90d4a4b7302685",
   "mb": 24,
   "news": [
-    "VED now runs on the current Ultron: morning brief, Spanish and Italian, the browser version, and fixes for memory and AI keys.",
-    "No popup when you switch Pilot on."
+    "Settings: About, Help and Support are out of the menu; Reset settings stays.",
+    "Voice and language: the Gemini transcription key field is back.",
+    "The app header reads VED again.",
+    "The splash no longer swaps fonts while it is on screen."
   ]
 }
