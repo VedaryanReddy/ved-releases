@@ -1,13 +1,13 @@
 {
-  "version": "1.2.2",
-  "versionCode": 1002002,
-  "url": "https://github.com/VedaryanReddy/ved-releases/releases/download/android-v1.2.2/VED-1.2.2-arm64-release.apk",
-  "sha256": "800b613762e227a97c63c9578def196a977c6835d0552f2b65cd045858a81562",
+  "version": "1.3.0",
+  "versionCode": 1003000,
+  "url": "https://github.com/VedaryanReddy/ved-releases/releases/download/android-v1.3.0/VED-1.3.0-arm64.apk",
+  "sha256": "3205eef87545b23cfc408a901a47417dde495f8524b9de46c0a6d96dcb38d362",
   "mb": 24,
   "news": [
-    "Reset settings sits on its own row again, the way it looked in 1.0.0.",
-    "The Pilot bar, update notice and QR code say VED, not Ultron.",
-    "Settings: About, Help and Support stay out of the menu.",
-    "Voice and language: the Gemini transcription key field is there."
+    "Built on the current Ultron, 1.0.12.",
+    "Saved chats: start a new one, switch, rename or delete. Each chat remembers only itself.",
+    "Better alarms: the time holds when the clocks change.",
+    "Fixed: HUD, provider timeouts and Pilot reliability."
   ]
 }
